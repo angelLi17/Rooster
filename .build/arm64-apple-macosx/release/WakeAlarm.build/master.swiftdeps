@@ -1,9 +1,0 @@
-version: "Apple Swift version 6.0.2 (swiftlang-6.0.2.1.2 clang-1600.0.26.4)"
-options: "65fdd11ccf0567911a0b0d012c38067f9ace97571f274e464ef7712648f50c28"
-build_start_time: [1796282542, 456356000]
-build_end_time: [1796282549, 76684000]
-inputs:
-  "/Users/Angel/Developer/Rooster/Sources/WakeAlarm/AlarmManager.swift": [1796282325, 619312305]
-  "/Users/Angel/Developer/Rooster/Sources/WakeAlarm/Audio.swift": [1796282315, 308875031]
-  "/Users/Angel/Developer/Rooster/Sources/WakeAlarm/Power.swift": [1796281973, 0]
-  "/Users/Angel/Developer/Rooster/Sources/WakeAlarm/WakeAlarmApp.swift": [1796282325, 875676100]
