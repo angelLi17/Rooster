@@ -1,0 +1,27 @@
+{
+  "": {
+    "dependencies": "/Users/Angel/Developer/Rooster/.build/arm64-apple-macosx/release/WakeAlarm.build/WakeAlarm.d",
+    "object": "/Users/Angel/Developer/Rooster/.build/arm64-apple-macosx/release/WakeAlarm.build/WakeAlarm.o",
+    "swift-dependencies": "/Users/Angel/Developer/Rooster/.build/arm64-apple-macosx/release/WakeAlarm.build/master.swiftdeps"
+  },
+  "/Users/Angel/Developer/Rooster/Sources/WakeAlarm/AlarmManager.swift": {
+    "object": "/Users/Angel/Developer/Rooster/.build/arm64-apple-macosx/release/WakeAlarm.build/AlarmManager.swift.o",
+    "swiftmodule": "/Users/Angel/Developer/Rooster/.build/arm64-apple-macosx/release/WakeAlarm.build/AlarmManager~partial.swiftmodule",
+    "swift-dependencies": "/Users/Angel/Developer/Rooster/.build/arm64-apple-macosx/release/WakeAlarm.build/AlarmManager.swiftdeps"
+  },
+  "/Users/Angel/Developer/Rooster/Sources/WakeAlarm/Audio.swift": {
+    "object": "/Users/Angel/Developer/Rooster/.build/arm64-apple-macosx/release/WakeAlarm.build/Audio.swift.o",
+    "swiftmodule": "/Users/Angel/Developer/Rooster/.build/arm64-apple-macosx/release/WakeAlarm.build/Audio~partial.swiftmodule",
+    "swift-dependencies": "/Users/Angel/Developer/Rooster/.build/arm64-apple-macosx/release/WakeAlarm.build/Audio.swiftdeps"
+  },
+  "/Users/Angel/Developer/Rooster/Sources/WakeAlarm/Power.swift": {
+    "object": "/Users/Angel/Developer/Rooster/.build/arm64-apple-macosx/release/WakeAlarm.build/Power.swift.o",
+    "swiftmodule": "/Users/Angel/Developer/Rooster/.build/arm64-apple-macosx/release/WakeAlarm.build/Power~partial.swiftmodule",
+    "swift-dependencies": "/Users/Angel/Developer/Rooster/.build/arm64-apple-macosx/release/WakeAlarm.build/Power.swiftdeps"
+  },
+  "/Users/Angel/Developer/Rooster/Sources/WakeAlarm/WakeAlarmApp.swift": {
+    "object": "/Users/Angel/Developer/Rooster/.build/arm64-apple-macosx/release/WakeAlarm.build/WakeAlarmApp.swift.o",
+    "swiftmodule": "/Users/Angel/Developer/Rooster/.build/arm64-apple-macosx/release/WakeAlarm.build/WakeAlarmApp~partial.swiftmodule",
+    "swift-dependencies": "/Users/Angel/Developer/Rooster/.build/arm64-apple-macosx/release/WakeAlarm.build/WakeAlarmApp.swiftdeps"
+  }
+}
